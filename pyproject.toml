@@ -40,7 +40,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-async = ['httpx (>=0.28.1,<0.29.0)']
+async = ['httpx (>=0.28.1,<0.30.0)']
 
 [project.urls]
 Homepage = 'https://ipregistry.co'
